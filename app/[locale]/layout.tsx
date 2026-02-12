@@ -6,8 +6,8 @@ import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 
 export const metadata: Metadata = {
-  title: SITE_CONFIG.name,
-  description: SITE_CONFIG.description,
+  title: SITE_CONFIG.en.name,
+  description: SITE_CONFIG.en.description,
 }
 
 interface LocaleLayoutProps {

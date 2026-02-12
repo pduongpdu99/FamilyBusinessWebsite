@@ -1,29 +1,30 @@
-"use client";
+'use client'
 
-import Link from "next/link";
-import { useTranslations } from "next-intl";
-import { useRouter, usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import LanguageSwitcher from "@/components/common/LanguageSwitcher";
-import ThemeToggle from "@/components/common/ThemeToggle";
-import { NAV_LINKS, SITE_CONFIG } from "@/lib/const";
-import Container from "./Container";
+import Link from 'next/link'
+import { useTranslations } from 'next-intl'
+import { usePathname } from 'next/navigation'
+import { Menu, X } from 'lucide-react'
+import { useState } from 'react'
+import { Button } from '@/components/ui/button'
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet'
+import LanguageSwitcher from '@/components/common/LanguageSwitcher'
+import ThemeToggle from '@/components/common/ThemeToggle'
+import { NAV_LINKS, SITE_CONFIG } from '@/lib/const'
+import Container from './Container'
 
 interface HeaderProps {
-  locale: string;
+  locale: string
 }
 
 export default function Header({ locale }: HeaderProps) {
-  const t = useTranslations();
-  const pathname = usePathname();
-  const [isOpen, setIsOpen] = useState(false);
+  const config = SITE_CONFIG[locale as 'vi' | 'en'] as any
+  const t = useTranslations()
+  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false)
 
-  const navLinks = locale === "vi" ? NAV_LINKS.vi : NAV_LINKS.en;
+  const navLinks = locale === 'vi' ? NAV_LINKS.vi : NAV_LINKS.en
 
-  const isActive = (href: string) => pathname === href;
+  const isActive = (href: string) => pathname === href
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background">
@@ -31,10 +32,10 @@ export default function Header({ locale }: HeaderProps) {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link
-            href={locale === "vi" ? "/vi" : "/en"}
+            href={locale === 'vi' ? '/vi' : '/en'}
             className="flex items-center gap-2 font-bold text-primary hover:text-primary/80"
           >
-            <span className="text-xl">{SITE_CONFIG.name}</span>
+            <span className="text-xl">{config.name}</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -45,8 +46,8 @@ export default function Header({ locale }: HeaderProps) {
                 href={link.href}
                 className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
                   isActive(link.href)
-                    ? "bg-primary/10 text-primary"
-                    : "text-foreground hover:bg-secondary"
+                    ? 'bg-primary/10 text-primary'
+                    : 'text-foreground hover:bg-secondary'
                 }`}
               >
                 {link.label}
@@ -69,7 +70,7 @@ export default function Header({ locale }: HeaderProps) {
                   variant="ghost"
                   size="icon"
                   className="h-9 w-9"
-                  aria-label={t("common.header.businessName")}
+                  aria-label={t('common.header.businessName')}
                 >
                   {isOpen ? (
                     <X className="h-5 w-5" />
@@ -87,8 +88,8 @@ export default function Header({ locale }: HeaderProps) {
                       onClick={() => setIsOpen(false)}
                       className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
                         isActive(link.href)
-                          ? "bg-primary/10 text-primary"
-                          : "text-foreground hover:bg-secondary"
+                          ? 'bg-primary/10 text-primary'
+                          : 'text-foreground hover:bg-secondary'
                       }`}
                     >
                       {link.label}
@@ -104,5 +105,5 @@ export default function Header({ locale }: HeaderProps) {
         </div>
       </Container>
     </header>
-  );
+  )
 }

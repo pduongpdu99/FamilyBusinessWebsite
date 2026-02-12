@@ -10,6 +10,7 @@ interface FooterProps {
 }
 
 export default function Footer({ locale }: FooterProps) {
+  const config = SITE_CONFIG[locale as 'vi' | 'en'] as any
   const t = useTranslations()
 
   return (
@@ -47,7 +48,11 @@ export default function Footer({ locale }: FooterProps) {
               <ul className="space-y-2 text-sm">
                 <li>
                   <Link
-                    href={locale === 'vi' ? '/vi/sua-do-dien-gia-dung' : '/en/home-appliance-repair'}
+                    href={
+                      locale === 'vi'
+                        ? '/vi/sua-do-dien-gia-dung'
+                        : '/en/home-appliance-repair'
+                    }
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
                     {locale === 'vi' ? 'Sửa Điện Gia Dụng' : 'Appliance Repair'}
@@ -55,7 +60,9 @@ export default function Footer({ locale }: FooterProps) {
                 </li>
                 <li>
                   <Link
-                    href={locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior'}
+                    href={
+                      locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior'
+                    }
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
                     {locale === 'vi' ? 'Nội Thất Ô Tô' : 'Car Interior'}
@@ -63,7 +70,11 @@ export default function Footer({ locale }: FooterProps) {
                 </li>
                 <li>
                   <Link
-                    href={locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business'}
+                    href={
+                      locale === 'vi'
+                        ? '/vi/kinh-doanh-chim-cut'
+                        : '/en/quail-business'
+                    }
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
                     {locale === 'vi' ? 'Kinh Doanh Chim Cút' : 'Quail Business'}
@@ -79,7 +90,9 @@ export default function Footer({ locale }: FooterProps) {
               </h3>
               <p className="text-sm text-muted-foreground">
                 {locale === 'vi' ? 'Thiết kế bởi' : 'Designed by'}{' '}
-                <span className="font-medium text-foreground">{BUSINESS_INFO.designer}</span>
+                <span className="font-medium text-foreground">
+                  {BUSINESS_INFO.designer}
+                </span>
               </p>
               <p className="text-sm text-muted-foreground mt-2">
                 {BUSINESS_INFO.designerPhone}
@@ -90,7 +103,8 @@ export default function Footer({ locale }: FooterProps) {
           {/* Bottom */}
           <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
             <p>
-              © {new Date().getFullYear()} {SITE_CONFIG.name}. {t('common.footer.allRights')}
+              © {new Date().getFullYear()} {config.name}.{' '}
+              {t('common.footer.allRights')}
             </p>
           </div>
         </div>

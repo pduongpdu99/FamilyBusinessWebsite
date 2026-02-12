@@ -35,13 +35,13 @@ export default function HeroSection({
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 leading-relaxed text-balance">
             {subtitle}
           </p>
-          <Button
+          {/* <Button
             size="lg"
             className="gap-2"
             onClick={() => router.push(ctaHref)}
           >
             {ctaText}
-          </Button>
+          </Button> */}
         </div>
       </Container>
     </section>

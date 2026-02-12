@@ -1,18 +1,26 @@
 // Business Configuration Constants
 export const SITE_CONFIG = {
-  name: 'Pham\'s Business',
-  title: 'Professional Repair Services',
-  description:
-    'Comprehensive repair services including home appliances, car interiors, and quail business support',
+  en: {
+    name: 'Duong Pham',
+    title: 'Professional Repair Services',
+    description:
+      'Repair services including home appliances, car interiors, and quail business support',
+  },
+  vi: {
+    name: 'Phạm Dương',
+    title: 'Dịch vụ sửa chữa',
+    description:
+      'Dịch vụ sửa chữa bao gồm thiết bị gia dụng, nội thất ô tô và hỗ trợ kinh doanh chim cút.',
+  },
 }
 
 export const BUSINESS_INFO = {
   fullAddress: '1004B Quang Trung, Quảng Ngãi, Vietnam',
   city: 'Quảng Ngãi',
   country: 'Vietnam',
-  phoneNumber: '+84905773065',
+  phoneNumber: '+84935443314',
   phoneNumberFormatted: '(+84) 905 773 065',
-  email: 'contact@phamduary.vn',
+  email: 'pduongpdu99@gmail.com',
   designer: 'Phạm Dương',
   designerPhone: '0935443314',
 }
@@ -157,21 +165,25 @@ export const FAQ_DATA = [
   {
     vi: {
       question: 'Giờ làm việc của bạn là gì?',
-      answer: 'Chúng tôi hoạt động từ thứ Hai đến thứ Bảy. Vui lòng liên hệ để biết giờ cụ thể.',
+      answer:
+        'Chúng tôi hoạt động từ thứ Hai đến thứ Bảy. Vui lòng liên hệ để biết giờ cụ thể.',
     },
     en: {
       question: 'What are your business hours?',
-      answer: 'We operate Monday through Saturday. Please contact us for specific hours.',
+      answer:
+        'We operate Monday through Saturday. Please contact us for specific hours.',
     },
   },
   {
     vi: {
       question: 'Bạn có cung cấp bảo hành không?',
-      answer: 'Có, tất cả các dịch vụ sửa chữa của chúng tôi đều được bảo hành. Liên hệ với chúng tôi để biết chi tiết.',
+      answer:
+        'Có, tất cả các dịch vụ sửa chữa của chúng tôi đều được bảo hành. Liên hệ với chúng tôi để biết chi tiết.',
     },
     en: {
       question: 'Do you offer warranties?',
-      answer: 'Yes, all our repair services come with a warranty. Contact us for details.',
+      answer:
+        'Yes, all our repair services come with a warranty. Contact us for details.',
     },
   },
 ]
