@@ -7,7 +7,7 @@ import ContactSection from '@/components/sections/ContactSection'
 import CallButton from '@/components/common/CallButton'
 import Container from '@/components/layout/Container'
 import SectionHeading from '@/components/common/SectionHeading'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardHeader, CardTitle } from '@/components/ui/card'
 import { SERVICE_DATA } from '@/lib/const'
 
 interface PageProps {
@@ -19,7 +19,6 @@ interface PageProps {
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const { locale } = await params
   const t = await getTranslations()
 
   return {
@@ -28,14 +27,12 @@ export async function generateMetadata({
   }
 }
 
-export default async function ApplianceRepairPageEn({
-  params,
-}: PageProps) {
+export default async function ApplianceRepairPageEn({ params }: PageProps) {
   const { locale } = await params
   const t = await getTranslations()
 
   const services = SERVICE_DATA.appliance.services.map((s) =>
-    locale === 'vi' ? s.vi : s.en
+    locale === 'vi' ? s.vi : s.en,
   )
 
   const otherServices = [
@@ -45,8 +42,7 @@ export default async function ApplianceRepairPageEn({
         locale === 'vi'
           ? 'Thiết kế và lắp đặt nội thất ô tô cao cấp'
           : 'Premium car interior design and installation',
-      href:
-        locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior',
+      href: locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior',
       icon: '🚗',
     },
     {
@@ -55,8 +51,7 @@ export default async function ApplianceRepairPageEn({
         locale === 'vi'
           ? 'Hỗ trợ kinh doanh nuôi và bán chim cút'
           : 'Support for quail farming and sales business',
-      href:
-        locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business',
+      href: locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business',
       icon: '🐦',
     },
   ]
@@ -126,13 +121,18 @@ export default async function ApplianceRepairPageEn({
       <section className="py-20 md:py-32">
         <Container>
           <SectionHeading
-            title={locale === 'vi' ? 'Các Dịch Vụ Của Chúng Tôi' : 'Our Services'}
+            title={
+              locale === 'vi' ? 'Các Dịch Vụ Của Chúng Tôi' : 'Our Services'
+            }
             centered={true}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-12">
             {services.map((service, index) => (
-              <Card key={index} className="hover:border-primary/50 transition-colors">
+              <Card
+                key={index}
+                className="hover:border-primary/50 transition-colors"
+              >
                 <CardHeader>
                   <CardTitle className="text-lg flex items-center gap-3">
                     <span>✓</span>
@@ -148,22 +148,14 @@ export default async function ApplianceRepairPageEn({
       {/* Why Choose Us */}
       <WhyChooseUsSection
         locale={locale}
-        title={
-          locale === 'vi'
-            ? 'Tại Sao Chọn Chúng Tôi'
-            : 'Why Choose Us'
-        }
+        title={locale === 'vi' ? 'Tại Sao Chọn Chúng Tôi' : 'Why Choose Us'}
         features={features}
       />
 
       {/* Other Services */}
       <OtherServicesSection
         locale={locale}
-        title={
-          locale === 'vi'
-            ? 'Các Dịch Vụ Khác'
-            : 'Other Services'
-        }
+        title={locale === 'vi' ? 'Các Dịch Vụ Khác' : 'Other Services'}
         services={otherServices}
       />
 

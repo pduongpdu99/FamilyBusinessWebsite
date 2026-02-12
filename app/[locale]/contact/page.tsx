@@ -15,7 +15,7 @@ export async function generateMetadata({
   const t = await getTranslations()
 
   return {
-    title: `${t('title')} | Pham\'s Business`,
+    title: `${t('common.header.title')}`,
     description: t('subtitle'),
   }
 }

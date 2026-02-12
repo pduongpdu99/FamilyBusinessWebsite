@@ -71,7 +71,9 @@ export default function ContactSection({
                 <p className="font-semibold text-foreground mb-1">
                   {locale === 'vi' ? 'Địa Chỉ' : 'Address'}
                 </p>
-                <p className="text-muted-foreground">{BUSINESS_INFO.fullAddress}</p>
+                <p className="text-muted-foreground">
+                  {BUSINESS_INFO.fullAddress}
+                </p>
               </div>
             </div>
 
@@ -81,7 +83,11 @@ export default function ContactSection({
                 <a href={`tel:${BUSINESS_INFO.phoneNumber}`}>{phoneText}</a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href={`https://maps.google.com/?q=${encodeURIComponent(BUSINESS_INFO.fullAddress)}`} target="_blank" rel="noopener noreferrer">
+                <a
+                  href={`https://maps.google.com/?q=${encodeURIComponent(BUSINESS_INFO.fullAddress)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {addressText}
                 </a>
               </Button>
