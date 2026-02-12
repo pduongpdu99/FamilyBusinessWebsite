@@ -37,7 +37,7 @@ export default async function CarInteriorPageEn({ params }: PageProps) {
 
   const otherServices = [
     {
-      title: locale === 'vi' ? 'Sửa Đồ Điện Gia Dụng' : 'Appliance Repair',
+      title: locale === 'vi' ? 'Sửa Đồ Điện Gia Dụng' : 'Home Appliance Repair',
       description:
         locale === 'vi'
           ? 'Sửa chữa chuyên nghiệp cho tất cả loại thiết bị gia dụng'
@@ -47,6 +47,11 @@ export default async function CarInteriorPageEn({ params }: PageProps) {
           ? '/vi/sua-do-dien-gia-dung'
           : '/en/home-appliance-repair',
       icon: '🔧',
+      // Ảnh thật (sau này thay bằng file local hoặc external)
+      image: '/images/services/appliance-repair.jpg', // hoặc URL từ Unsplash/iStock
+      // Placeholder gray nếu chưa có ảnh thật
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Appliance+Repair',
     },
     {
       title: locale === 'vi' ? 'Kinh Doanh Chim Cút' : 'Quail Business',
@@ -54,8 +59,11 @@ export default async function CarInteriorPageEn({ params }: PageProps) {
         locale === 'vi'
           ? 'Hỗ trợ kinh doanh nuôi và bán chim cút'
           : 'Support for quail farming and sales business',
-      href: locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business',
+      href: locale === 'vi' ? '/vi/quail-business' : '/en/quail-business',
       icon: '🐦',
+      image: '/images/services/quail-farm.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Quail+Business',
     },
   ]
 

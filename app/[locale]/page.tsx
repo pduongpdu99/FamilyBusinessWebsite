@@ -38,9 +38,14 @@ export default async function HomePage({ params }: HomePageProps) {
           : 'Professional repair services for all home appliances',
       href:
         locale === 'vi'
-          ? '/vi/sua-do-dien-gia-dung'
+          ? '/vi/home-appliance-repair'
           : '/en/home-appliance-repair',
       icon: '🔧',
+      // Ảnh thật (sau này thay bằng file local hoặc external)
+      image: '/images/services/appliance-repair.jpg', // hoặc URL từ Unsplash/iStock
+      // Placeholder gray nếu chưa có ảnh thật
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Appliance+Repair',
     },
     {
       title: locale === 'vi' ? 'Nội Thất Ô Tô' : 'Car Interior',
@@ -48,8 +53,11 @@ export default async function HomePage({ params }: HomePageProps) {
         locale === 'vi'
           ? 'Thiết kế và lắp đặt nội thất ô tô cao cấp'
           : 'Premium car interior design and installation',
-      href: locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior',
+      href: locale === 'vi' ? '/vi/car-interior' : '/en/car-interior',
       icon: '🚗',
+      image: '/images/services/car-interior.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Car+Interior',
     },
     {
       title: locale === 'vi' ? 'Kinh Doanh Chim Cút' : 'Quail Business',
@@ -57,8 +65,11 @@ export default async function HomePage({ params }: HomePageProps) {
         locale === 'vi'
           ? 'Hỗ trợ kinh doanh nuôi và bán chim cút'
           : 'Support for quail farming and sales business',
-      href: locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business',
+      href: locale === 'vi' ? '/vi/quail-business' : '/en/quail-business',
       icon: '🐦',
+      image: '/images/services/quail-farm.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Quail+Business',
     },
   ]
 
@@ -71,7 +82,7 @@ export default async function HomePage({ params }: HomePageProps) {
         ctaText={t('home.hero.cta')}
         ctaHref={
           locale === 'vi'
-            ? '/vi/sua-do-dien-gia-dung'
+            ? '/vi/home-appliance-repair'
             : '/en/home-appliance-repair'
         }
       />

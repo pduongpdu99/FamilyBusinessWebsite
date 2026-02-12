@@ -32,19 +32,26 @@ export default async function QuailBusinessPageEn({ params }: PageProps) {
   const t = await getTranslations()
 
   const services = SERVICE_DATA.quailBusiness.services.map((s) =>
-    locale === 'vi' ? s.vi : s.en
+    locale === 'vi' ? s.vi : s.en,
   )
 
   const otherServices = [
     {
-      title: locale === 'vi' ? 'Sửa Đồ Điện Gia Dụng' : 'Appliance Repair',
+      title: locale === 'vi' ? 'Sửa Đồ Điện Gia Dụng' : 'Home Appliance Repair',
       description:
         locale === 'vi'
           ? 'Sửa chữa chuyên nghiệp cho tất cả loại thiết bị gia dụng'
           : 'Professional repair services for all home appliances',
       href:
-        locale === 'vi' ? '/vi/sua-do-dien-gia-dung' : '/en/home-appliance-repair',
+        locale === 'vi'
+          ? '/vi/sua-do-dien-gia-dung'
+          : '/en/home-appliance-repair',
       icon: '🔧',
+      // Ảnh thật (sau này thay bằng file local hoặc external)
+      image: '/images/services/appliance-repair.jpg', // hoặc URL từ Unsplash/iStock
+      // Placeholder gray nếu chưa có ảnh thật
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Appliance+Repair',
     },
     {
       title: locale === 'vi' ? 'Nội Thất Ô Tô' : 'Car Interior',
@@ -52,8 +59,11 @@ export default async function QuailBusinessPageEn({ params }: PageProps) {
         locale === 'vi'
           ? 'Thiết kế và lắp đặt nội thất ô tô cao cấp'
           : 'Premium car interior design and installation',
-      href: locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior',
+      href: locale === 'vi' ? '/vi/car-interior' : '/en/car-interior',
       icon: '🚗',
+      image: '/images/services/car-interior.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Car+Interior',
     },
   ]
 
@@ -101,9 +111,7 @@ export default async function QuailBusinessPageEn({ params }: PageProps) {
     {
       title: locale === 'vi' ? 'Mạng Lưới Khách Hàng' : 'Customer Network',
       description:
-        locale === 'vi'
-          ? 'Kết nối với nhà mua hàng'
-          : 'Connect with buyers',
+        locale === 'vi' ? 'Kết nối với nhà mua hàng' : 'Connect with buyers',
       icon: '🤝',
     },
   ]
@@ -122,13 +130,18 @@ export default async function QuailBusinessPageEn({ params }: PageProps) {
       <section className="py-20 md:py-32">
         <Container>
           <SectionHeading
-            title={locale === 'vi' ? 'Các Dịch Vụ Của Chúng Tôi' : 'Our Services'}
+            title={
+              locale === 'vi' ? 'Các Dịch Vụ Của Chúng Tôi' : 'Our Services'
+            }
             centered={true}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-12">
             {services.map((service, index) => (
-              <Card key={index} className="hover:border-primary/50 transition-colors">
+              <Card
+                key={index}
+                className="hover:border-primary/50 transition-colors"
+              >
                 <CardHeader>
                   <CardTitle className="text-lg flex items-center gap-3">
                     <span>✓</span>

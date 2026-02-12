@@ -42,8 +42,11 @@ export default async function ApplianceRepairPageEn({ params }: PageProps) {
         locale === 'vi'
           ? 'Thiết kế và lắp đặt nội thất ô tô cao cấp'
           : 'Premium car interior design and installation',
-      href: locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior',
+      href: locale === 'vi' ? '/vi/car-interior' : '/en/car-interior',
       icon: '🚗',
+      image: '/images/services/car-interior.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Car+Interior',
     },
     {
       title: locale === 'vi' ? 'Kinh Doanh Chim Cút' : 'Quail Business',
@@ -51,8 +54,11 @@ export default async function ApplianceRepairPageEn({ params }: PageProps) {
         locale === 'vi'
           ? 'Hỗ trợ kinh doanh nuôi và bán chim cút'
           : 'Support for quail farming and sales business',
-      href: locale === 'vi' ? '/vi/kinh-doanh-chim-cut' : '/en/quail-business',
+      href: locale === 'vi' ? '/vi/quail-business' : '/en/quail-business',
       icon: '🐦',
+      image: '/images/services/quail-farm.jpg',
+      placeholderImage:
+        'https://via.placeholder.com/400x300/eeeeee/cccccc?text=Quail+Business',
     },
   ]
 

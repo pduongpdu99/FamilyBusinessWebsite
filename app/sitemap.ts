@@ -17,9 +17,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Service pages
     const servicePages = [
-      locale === 'vi' ? 'sua-do-dien-gia-dung' : 'home-appliance-repair',
-      locale === 'vi' ? 'noi-that-o-to' : 'car-interior',
-      locale === 'vi' ? 'kinh-doanh-chim-cut' : 'quail-business',
+      'home-appliance-repair',
+      'car-interior',
+      'quail-business',
     ]
 
     servicePages.forEach((page) => {

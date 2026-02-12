@@ -5,12 +5,16 @@ export const SITE_CONFIG = {
     title: 'Professional Repair Services',
     description:
       'Repair services including home appliances, car interiors, and quail business support',
+
+    allRight:
+      'All rights reserved.\nDesigned & developed by Phạm Dương — 0935443314',
   },
   vi: {
     name: 'Phạm Dương',
     title: 'Dịch vụ sửa chữa',
     description:
       'Dịch vụ sửa chữa bao gồm thiết bị gia dụng, nội thất ô tô và hỗ trợ kinh doanh chim cút.',
+    allRight: 'Thiết kế & xây dựng website bởi Phạm Dương — 0935443314',
   },
 }
 
@@ -60,10 +64,10 @@ export const SERVICE_DATA = {
     image: '/images/appliance-repair.jpg',
     icon: '🔧',
     services: [
-      {
-        vi: 'Sửa Chữa Tủ Lạnh',
-        en: 'Refrigerator Repair',
-      },
+      // {
+      //   vi: 'Sửa Chữa Tủ Lạnh',
+      //   en: 'Refrigerator Repair',
+      // },
       {
         vi: 'Sửa Chữa Máy Giặt',
         en: 'Washing Machine Repair',
@@ -88,7 +92,7 @@ export const SERVICE_DATA = {
   },
   carInterior: {
     slug: {
-      vi: 'noi-that-o-to',
+      vi: 'car-interior',
       en: 'car-interior',
     },
     image: '/images/car-interior.jpg',
@@ -118,7 +122,7 @@ export const SERVICE_DATA = {
   },
   quailBusiness: {
     slug: {
-      vi: 'kinh-doanh-chim-cut',
+      vi: 'quail-business',
       en: 'quail-business',
     },
     image: '/images/quail-business.jpg',
@@ -192,10 +196,10 @@ export const FAQ_DATA = [
 export const NAV_LINKS = {
   vi: [
     { href: '/vi', label: 'Trang chủ' },
-    { href: '/vi/sua-do-dien-gia-dung', label: 'Sửa Đồ Điện Gia Dụng' },
-    { href: '/vi/noi-that-o-to', label: 'Nội Thất Ô Tô' },
-    { href: '/vi/kinh-doanh-chim-cut', label: 'Kinh Doanh Chim Cút' },
-    { href: '/vi/lien-he', label: 'Liên Hệ' },
+    { href: '/vi/home-appliance-repair', label: 'Sửa Đồ Điện Gia Dụng' },
+    { href: '/vi/car-interior', label: 'Nội Thất Ô Tô' },
+    { href: '/vi/quail-business', label: 'Kinh Doanh Chim Cút' },
+    { href: '/vi/contact', label: 'Liên Hệ' },
   ],
   en: [
     { href: '/en', label: 'Home' },

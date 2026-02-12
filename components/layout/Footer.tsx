@@ -61,7 +61,7 @@ export default function Footer({ locale }: FooterProps) {
                 <li>
                   <Link
                     href={
-                      locale === 'vi' ? '/vi/noi-that-o-to' : '/en/car-interior'
+                      locale === 'vi' ? '/vi/car-interior' : '/en/car-interior'
                     }
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
@@ -72,7 +72,7 @@ export default function Footer({ locale }: FooterProps) {
                   <Link
                     href={
                       locale === 'vi'
-                        ? '/vi/kinh-doanh-chim-cut'
+                        ? '/vi/quail-business'
                         : '/en/quail-business'
                     }
                     className="text-muted-foreground hover:text-primary transition-colors"
@@ -103,8 +103,8 @@ export default function Footer({ locale }: FooterProps) {
           {/* Bottom */}
           <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
             <p>
-              © {new Date().getFullYear()} {config.name}.{' '}
-              {t('common.footer.allRights')}
+              © {new Date().getFullYear()} {config.name}. <br />
+              {config.allRight}
             </p>
           </div>
         </div>
