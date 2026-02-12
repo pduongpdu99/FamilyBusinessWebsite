@@ -1,0 +1,36 @@
+{
+  "appliance": {
+    "title": "Home Appliance Repair",
+    "description": "Professional repair services for all types of home appliances",
+    "services": [
+      "Refrigerator Repair",
+      "Washing Machine Repair",
+      "Microwave Repair",
+      "Air Conditioner Repair",
+      "Television Repair",
+      "Water Heater Repair"
+    ]
+  },
+  "carInterior": {
+    "title": "Car Interior",
+    "description": "Premium car interior design and installation",
+    "services": [
+      "Fabric Seat Installation",
+      "Leather Seat Installation",
+      "Gas Tubing Installation",
+      "Audio System Installation",
+      "Custom Interior Installation"
+    ]
+  },
+  "quailBusiness": {
+    "title": "Quail Business",
+    "description": "Support for quail farming and sales business",
+    "services": [
+      "Breeding Quail Supply",
+      "Farming Technique Consultation",
+      "Quail House Construction",
+      "Sales Support",
+      "Quality Feed Supply"
+    ]
+  }
+}

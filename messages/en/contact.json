@@ -1,0 +1,12 @@
+{
+  "title": "Get In Touch",
+  "subtitle": "We're ready to answer any of your questions",
+  "form": {
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "message": "Message",
+    "submit": "Send",
+    "required": "This field is required"
+  }
+}

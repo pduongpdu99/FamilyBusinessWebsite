@@ -1,0 +1,102 @@
+{
+  "common": {
+    "nav": {
+      "home": "Home",
+      "appliance": "Appliance Repair",
+      "carInterior": "Car Interior",
+      "quailBusiness": "Quail Business",
+      "contact": "Contact",
+      "language": "Language",
+      "theme": "Theme"
+    },
+    "header": {
+      "businessName": "Phạm Dương Repair Service",
+      "tagline": "Professional Repair Services"
+    },
+    "footer": {
+      "address": "1004B Quang Trung, Quảng Ngãi, Vietnam",
+      "phone": "(+84) 905 773 065",
+      "designer": "Designed by Phạm Dương — 0935443314",
+      "allRights": "All rights reserved."
+    },
+    "common": {
+      "call": "Call Now",
+      "contact": "Contact",
+      "learnMore": "Learn More",
+      "close": "Close",
+      "menu": "Menu"
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "We're ready to answer any of your questions",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "message": "Message",
+      "submit": "Send",
+      "required": "This field is required"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What services do you provide?",
+        "answer": "We provide three main services: home appliance repair, car interior installation, and quail business support."
+      },
+      {
+        "question": "What are your business hours?",
+        "answer": "We operate Monday through Saturday. Please contact us for specific hours."
+      },
+      {
+        "question": "Do you offer warranties?",
+        "answer": "Yes, all our repair services come with a warranty. Contact us for details."
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "title": "Comprehensive Repair Services",
+      "subtitle": "From home appliances to car interiors and quail business solutions",
+      "cta": "Contact Us"
+    }
+  },
+  "services": {
+    "appliance": {
+      "title": "Home Appliance Repair",
+      "description": "Professional repair services for all types of home appliances",
+      "services": [
+        "Refrigerator Repair",
+        "Washing Machine Repair",
+        "Microwave Repair",
+        "Air Conditioner Repair",
+        "Television Repair",
+        "Water Heater Repair"
+      ]
+    },
+    "carInterior": {
+      "title": "Car Interior",
+      "description": "Premium car interior design and installation",
+      "services": [
+        "Fabric Seat Installation",
+        "Leather Seat Installation",
+        "Gas Tubing Installation",
+        "Audio System Installation",
+        "Custom Interior Installation"
+      ]
+    },
+    "quailBusiness": {
+      "title": "Quail Business",
+      "description": "Support for quail farming and sales business",
+      "services": [
+        "Breeding Quail Supply",
+        "Farming Technique Consultation",
+        "Quail House Construction",
+        "Sales Support",
+        "Quality Feed Supply"
+      ]
+    }
+  }
+}

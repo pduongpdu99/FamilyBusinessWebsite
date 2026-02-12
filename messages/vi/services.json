@@ -1,0 +1,36 @@
+{
+  "appliance": {
+    "title": "Sửa Đồ Điện Gia Dụng",
+    "description": "Sửa chữa chuyên nghiệp cho tất cả loại thiết bị gia dụng",
+    "services": [
+      "Sửa Chữa Tủ Lạnh",
+      "Sửa Chữa Máy Giặt",
+      "Sửa Chữa Lò Vi Sóng",
+      "Sửa Chữa Điều Hòa",
+      "Sửa Chữa Tivi",
+      "Sửa Chữa Bình Nóng Lạnh"
+    ]
+  },
+  "carInterior": {
+    "title": "Nội Thất Ô Tô",
+    "description": "Thiết kế và lắp đặt nội thất ô tô cao cấp",
+    "services": [
+      "Lắp Ghế Nỉ",
+      "Lắp Ghế Da",
+      "Lắp Đường Ống Khí",
+      "Lắp Hệ Thống Âm Thanh",
+      "Lắp Đặt Nội Thất Tùy Chỉnh"
+    ]
+  },
+  "quailBusiness": {
+    "title": "Kinh Doanh Chim Cút",
+    "description": "Hỗ trợ kinh doanh nuôi và bán chim cút",
+    "services": [
+      "Cung Cấp Chim Cút Giống",
+      "Tư Vấn Kỹ Thuật Nuôi",
+      "Xây Dựng Chuồng Chim",
+      "Hỗ Trợ Bán Hàng",
+      "Cung Cấp Thức Ăn Chất Lượng"
+    ]
+  }
+}

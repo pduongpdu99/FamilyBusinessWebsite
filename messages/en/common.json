@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "appliance": "Appliance Repair",
+    "carInterior": "Car Interior",
+    "quailBusiness": "Quail Business",
+    "contact": "Contact",
+    "language": "Language",
+    "theme": "Theme"
+  },
+  "header": {
+    "businessName": "Phạm Dương Repair Service",
+    "tagline": "Professional Repair Services"
+  },
+  "footer": {
+    "address": "1004B Quang Trung, Quảng Ngãi, Vietnam",
+    "phone": "(+84) 905 773 065",
+    "designer": "Designed by Phạm Dương — 0935443314",
+    "allRights": "All rights reserved."
+  },
+  "common": {
+    "call": "Call Now",
+    "contact": "Contact",
+    "learnMore": "Learn More",
+    "close": "Close",
+    "menu": "Menu"
+  }
+}

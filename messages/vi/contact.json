@@ -1,0 +1,12 @@
+{
+  "title": "Liên Hệ Với Chúng Tôi",
+  "subtitle": "Chúng tôi sẵn sàng trả lời mọi câu hỏi của bạn",
+  "form": {
+    "name": "Họ Tên",
+    "email": "Email",
+    "phone": "Số Điện Thoại",
+    "message": "Tin Nhắn",
+    "submit": "Gửi",
+    "required": "Trường này là bắt buộc"
+  }
+}
