@@ -23,8 +23,8 @@ export async function generateMetadata({
   const t = await getTranslations()
 
   return {
-    title: `${t('appliance.title')} | Phạm Dương Repair Service`,
-    description: t('appliance.description'),
+    title: `${t('services.appliance.title')}`,
+    description: t('services.appliance.description'),
   }
 }
 
@@ -116,8 +116,8 @@ export default async function ApplianceRepairPageEn({
     <>
       <HeroSection
         locale={locale}
-        title={t('appliance.title')}
-        subtitle={t('appliance.description')}
+        title={t('services.appliance.title')}
+        subtitle={t('services.appliance.description')}
         ctaText={locale === 'vi' ? 'Gọi Ngay' : 'Call Now'}
         ctaHref={`tel:+84905773065`}
       />

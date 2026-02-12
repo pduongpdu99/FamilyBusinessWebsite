@@ -1,6 +1,6 @@
 // Business Configuration Constants
 export const SITE_CONFIG = {
-  name: 'Phạm Dương Repair Service',
+  name: 'Pham\'s Business',
   title: 'Professional Repair Services',
   description:
     'Comprehensive repair services including home appliances, car interiors, and quail business support',

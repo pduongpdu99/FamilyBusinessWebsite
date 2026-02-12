@@ -9,11 +9,7 @@ export type Locale = (typeof LOCALES)[number];
 
 export default getRequestConfig(async ({ locale }) => ({
   messages: {
-    ...(await import(`./messages/${locale}/common.json`)).default,
-    ...(await import(`./messages/${locale}/home.json`)).default,
-    ...(await import(`./messages/${locale}/services.json`)).default,
-    ...(await import(`./messages/${locale}/contact.json`)).default,
-    ...(await import(`./messages/${locale}/faq.json`)).default,
+    ...(await import(`./messages/${locale}.json`)).default,
   },
 }));
 

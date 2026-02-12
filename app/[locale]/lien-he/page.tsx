@@ -15,8 +15,8 @@ export async function generateMetadata({
   const t = await getTranslations()
 
   return {
-    title: `${t('title')} | Phạm Dương Repair Service`,
-    description: t('subtitle'),
+    title: `${t('common.header.businessName')}`,
+    description: t('contact.subtitle'),
   }
 }
 
@@ -28,8 +28,8 @@ export default async function ContactPage({ params }: PageProps) {
     <>
       <ContactSection
         locale={locale}
-        title={t('title')}
-        subtitle={t('subtitle')}
+        title={t('contact.title')}
+        subtitle={t('contact.subtitle')}
       />
 
       <CallButton />

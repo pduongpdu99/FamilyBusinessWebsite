@@ -1,29 +1,31 @@
 {
-  "nav": {
-    "home": "Trang chủ",
-    "appliance": "Sửa chữa điện gia dụng",
-    "carInterior": "Nội thất ô tô",
-    "quailBusiness": "Kinh doanh chim cút",
-    "contact": "Liên hệ",
-    "language": "Ngôn ngữ",
-    "theme": "Giao diện"
-  },
-  "header": {
-    "businessName": "Dịch Vụ Sửa Chữa Phạm Dương",
-    "tagline": "Dịch vụ sửa chữa chuyên nghiệp"
-  },
-  "footer": {
-    "address": "1004B Quang Trung, Quảng Ngãi, Việt Nam",
-    "phone": "(+84) 905 773 065",
-    "designer": "Thiết kế bởi Phạm Dương — 0935443314",
-    "allRights": "Bảo lưu mọi quyền."
-  },
   "common": {
-    "call": "Gọi ngay",
-    "contact": "Liên hệ",
-    "learnMore": "Tìm hiểu thêm",
-    "close": "Đóng",
-    "menu": "Menu"
+    "nav": {
+      "home": "Trang chủ",
+      "appliance": "Sửa chữa điện gia dụng",
+      "carInterior": "Nội thất ô tô",
+      "quailBusiness": "Kinh doanh chim cút",
+      "contact": "Liên hệ",
+      "language": "Ngôn ngữ",
+      "theme": "Giao diện"
+    },
+    "header": {
+      "businessName": "Dịch Vụ Sửa Chữa",
+      "tagline": "Dịch vụ sửa chữa chuyên nghiệp"
+    },
+    "footer": {
+      "address": "1004B Quang Trung, Quảng Ngãi, Việt Nam",
+      "phone": "(+84) 905 773 065",
+      "designer": "Thiết kế bởi Phạm Dương — 0935443314",
+      "allRights": "Bảo lưu mọi quyền."
+    },
+    "common": {
+      "call": "Gọi ngay",
+      "contact": "Liên hệ",
+      "learnMore": "Tìm hiểu thêm",
+      "close": "Đóng",
+      "menu": "Menu"
+    }
   },
   "contact": {
     "title": "Liên hệ với chúng tôi",
@@ -45,7 +47,7 @@
         "answer": "Chúng tôi cung cấp ba dịch vụ chính: sửa chữa điện gia dụng, thi công nội thất ô tô và hỗ trợ kinh doanh chim cút."
       },
       {
-        "question": "Thời gian làm việc của bạn là khi nào?",
+        "question": "Thời gian làm việc của bạn như thế nào?",
         "answer": "Chúng tôi làm việc từ thứ Hai đến thứ Bảy. Vui lòng liên hệ để biết giờ cụ thể."
       },
       {
@@ -54,43 +56,47 @@
       }
     ]
   },
-  "hero": {
-    "title": "Dịch vụ sửa chữa toàn diện",
-    "subtitle": "Từ thiết bị gia dụng đến nội thất ô tô và giải pháp kinh doanh chim cút",
-    "cta": "Liên hệ ngay"
+  "home": {
+    "hero": {
+      "title": "Dịch vụ sửa chữa toàn diện",
+      "subtitle": "Từ thiết bị gia dụng đến nội thất ô tô và giải pháp kinh doanh chim cút",
+      "cta": "Liên hệ ngay"
+    }
   },
-  "appliance": {
-    "title": "Sửa chữa điện gia dụng",
-    "description": "Dịch vụ sửa chữa chuyên nghiệp cho mọi loại thiết bị gia dụng",
-    "services": [
-      "Sửa tủ lạnh",
-      "Sửa máy giặt",
-      "Sửa lò vi sóng",
-      "Sửa máy lạnh",
-      "Sửa tivi",
-      "Sửa máy nước nóng"
-    ]
-  },
-  "carInterior": {
-    "title": "Nội thất ô tô",
-    "description": "Thiết kế và thi công nội thất ô tô cao cấp",
-    "services": [
-      "Lắp ghế vải",
-      "Lắp ghế da",
-      "Lắp đặt hệ thống ống gas",
-      "Lắp đặt hệ thống âm thanh",
-      "Thi công nội thất theo yêu cầu"
-    ]
-  },
-  "quailBusiness": {
-    "title": "Kinh doanh chim cút",
-    "description": "Hỗ trợ chăn nuôi và kinh doanh chim cút",
-    "services": [
-      "Cung cấp chim cút giống",
-      "Tư vấn kỹ thuật chăn nuôi",
-      "Xây dựng chuồng trại",
-      "Hỗ trợ đầu ra",
-      "Cung cấp thức ăn chất lượng"
-    ]
+  "services": {
+    "appliance": {
+      "title": "Sửa chữa điện gia dụng",
+      "description": "Dịch vụ sửa chữa chuyên nghiệp cho mọi loại thiết bị gia dụng",
+      "services": [
+        "Sửa tủ lạnh",
+        "Sửa máy giặt",
+        "Sửa lò vi sóng",
+        "Sửa máy lạnh",
+        "Sửa tivi",
+        "Sửa máy nước nóng"
+      ]
+    },
+    "carInterior": {
+      "title": "Nội thất ô tô",
+      "description": "Thiết kế và thi công nội thất ô tô cao cấp",
+      "services": [
+        "Lắp đặt ghế vải",
+        "Lắp đặt ghế da",
+        "Lắp đặt hệ thống ống gas",
+        "Lắp đặt hệ thống âm thanh",
+        "Thi công nội thất theo yêu cầu"
+      ]
+    },
+    "quailBusiness": {
+      "title": "Kinh doanh chim cút",
+      "description": "Hỗ trợ chăn nuôi và kinh doanh chim cút",
+      "services": [
+        "Cung cấp chim cút giống",
+        "Tư vấn kỹ thuật chăn nuôi",
+        "Xây dựng chuồng trại",
+        "Hỗ trợ đầu ra",
+        "Cung cấp thức ăn chất lượng"
+      ]
+    }
   }
 }

@@ -19,12 +19,11 @@ interface PageProps {
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const { locale } = await params
   const t = await getTranslations()
 
   return {
-    title: `${t('carInterior.title')} | Phạm Dương Repair Service`,
-    description: t('carInterior.description'),
+    title: `${t('services.carInterior.title')}`,
+    description: t('services.carInterior.description'),
   }
 }
 
@@ -114,8 +113,8 @@ export default async function CarInteriorPage({ params }: PageProps) {
     <>
       <HeroSection
         locale={locale}
-        title={t('carInterior.title')}
-        subtitle={t('carInterior.description')}
+        title={t('services.carInterior.title')}
+        subtitle={t('services.carInterior.description')}
         ctaText={locale === 'vi' ? 'Gọi Ngay' : 'Call Now'}
         ctaHref={`tel:+84905773065`}
       />

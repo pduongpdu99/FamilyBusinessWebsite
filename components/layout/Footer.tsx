@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import { BUSINESS_INFO } from '@/lib/const'
+import { BUSINESS_INFO, SITE_CONFIG } from '@/lib/const'
 import Container from './Container'
 
 interface FooterProps {
@@ -10,7 +10,7 @@ interface FooterProps {
 }
 
 export default function Footer({ locale }: FooterProps) {
-  const t = useTranslations('footer')
+  const t = useTranslations()
 
   return (
     <footer className="border-t border-border bg-background/50">
@@ -90,7 +90,7 @@ export default function Footer({ locale }: FooterProps) {
           {/* Bottom */}
           <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
             <p>
-              © {new Date().getFullYear()} {SITE_CONFIG.name}. {t('allRights')}
+              © {new Date().getFullYear()} {SITE_CONFIG.name}. {t('common.footer.allRights')}
             </p>
           </div>
         </div>

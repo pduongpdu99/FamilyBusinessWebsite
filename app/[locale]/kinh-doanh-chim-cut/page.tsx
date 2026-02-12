@@ -19,12 +19,11 @@ interface PageProps {
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const { locale } = await params
   const t = await getTranslations()
 
   return {
-    title: `${t('quailBusiness.title')} | Phạm Dương Repair Service`,
-    description: t('quailBusiness.description'),
+    title: `${t('services.quailBusiness.title')}`,
+    description: t('services.quailBusiness.description'),
   }
 }
 
@@ -113,8 +112,8 @@ export default async function QuailBusinessPage({ params }: PageProps) {
     <>
       <HeroSection
         locale={locale}
-        title={t('quailBusiness.title')}
-        subtitle={t('quailBusiness.description')}
+        title={t('services.quailBusiness.title')}
+        subtitle={t('services.quailBusiness.description')}
         ctaText={locale === 'vi' ? 'Gọi Ngay' : 'Call Now'}
         ctaHref={`tel:+84905773065`}
       />

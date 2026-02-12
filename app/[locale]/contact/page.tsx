@@ -12,11 +12,10 @@ interface PageProps {
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const { locale } = await params
   const t = await getTranslations()
 
   return {
-    title: `${t('title')} | Phạm Dương Repair Service`,
+    title: `${t('title')} | Pham\'s Business`,
     description: t('subtitle'),
   }
 }
@@ -29,8 +28,8 @@ export default async function ContactPageEn({ params }: PageProps) {
     <>
       <ContactSection
         locale={locale}
-        title={t('title')}
-        subtitle={t('subtitle')}
+        title={t('contact.title')}
+        subtitle={t('contact.subtitle')}
       />
 
       <CallButton />

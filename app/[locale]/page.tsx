@@ -18,7 +18,7 @@ export async function generateMetadata({
   const t = await getTranslations();
 
   return {
-    title: `${SITE_CONFIG.name} | ${t("title")}`,
+    title: `${SITE_CONFIG.name} | ${t("home.hero.title")}`,
     description: SITE_CONFIG.description,
   };
 }
@@ -64,9 +64,9 @@ export default async function HomePage({ params }: HomePageProps) {
     <>
       <HeroSection
         locale={locale}
-        title={t("title")}
-        subtitle={t("subtitle")}
-        ctaText={t("cta")}
+        title={t("home.hero.title")}
+        subtitle={t("home.hero.subtitle")}
+        ctaText={t("home.hero.cta")}
         ctaHref={
           locale === "vi"
             ? "/vi/sua-do-dien-gia-dung"

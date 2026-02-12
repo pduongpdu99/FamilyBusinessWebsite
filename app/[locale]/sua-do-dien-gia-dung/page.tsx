@@ -20,12 +20,11 @@ interface PageProps {
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const { locale } = await params
   const t = await getTranslations()
 
   return {
-    title: `${t('appliance.title')} | Phạm Dương Repair Service`,
-    description: t('appliance.description'),
+    title: `${t('services.appliance.title')}`,
+    description: t('services.appliance.description'),
   }
 }
 
@@ -115,8 +114,8 @@ export default async function ApplianceRepairPage({ params }: PageProps) {
     <>
       <HeroSection
         locale={locale}
-        title={t('appliance.title')}
-        subtitle={t('appliance.description')}
+        title={t('services.appliance.title')}
+        subtitle={t('services.appliance.description')}
         ctaText={locale === 'vi' ? 'Gọi Ngay' : 'Call Now'}
         ctaHref={`tel:+84905773065`}
       />
